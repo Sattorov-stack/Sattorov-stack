@@ -1,10 +1,11 @@
 # Hi, I'm Bakhtiyor Sattorov
 
-**Full-stack and desktop developer.** I build native macOS utilities, business automation systems, Telegram bots, and cross-platform desktop applications — from architecture to Linux server deployment.
+**Full-stack and desktop developer.** I build websites, web applications, business automation systems, native macOS utilities, and Telegram bots — from interface and backend architecture to Linux server deployment.
 
-- Production systems: auto service CRM, logistics and fleet management platforms (waybills, admin panels, client and driver workflows), and Telegram bots for tracking, accounting, and notifications.
+- Websites and web apps: responsive business websites, landing pages, admin panels, and PWA platforms tailored for real-world operations (auto service CRM, dashboards, client portals).
+- Production business systems: logistics and fleet management platforms (waybills, dispatch, driver workflows) and Telegram bots for tracking, accounting, and notifications.
 - Native macOS and desktop apps: SwiftUI menu bar and notch utilities, plus C++/Qt and Electron tools focused on speed, offline privacy, and clean interfaces.
-- Infrastructure and automation: Linux VPS setup and hardening, Nginx, Docker, n8n, local LLM pipelines (Ollama), and GitHub Actions.
+- Infrastructure and automation: Linux VPS setup and hardening, Nginx, HTTPS, Docker, n8n, local LLM pipelines (Ollama), and GitHub Actions.
 
 Open to interesting projects and collaborations — fastest way to reach me is Telegram.
 
@@ -30,10 +31,13 @@ Open to interesting projects and collaborations — fastest way to reach me is T
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-**Frontend**
+**Web & Frontend**
 
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css&logoColor=white)
 
 **Infrastructure & Tools**
 
