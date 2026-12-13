@@ -23,6 +23,7 @@ Open to interesting projects and collaborations — fastest way to reach me is T
 **Backend & Automation**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
@@ -56,7 +57,21 @@ Open to interesting projects and collaborations — fastest way to reach me is T
 
 ## Projects
 
-### 1. Konverter — offline file converter with a radial wheel
+### 1. Chaihana Sheikh — restaurant website, guest PWA, and QR ordering platform
+
+![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
+
+Full-featured website and ordering ecosystem for a 24/7 restaurant: public site with menu (116 dishes), table booking, banquets, delivery, and legal compliance pages. Includes a guest PWA with SMS/Telegram login and live chat, QR table ordering (split bills, guest treat mode, waiter call, tips), and a role-based staff workspace for admins, waiters, and kitchen with Telegram alerts and CSV reports.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
+
+**Website:** [sheih24.ru](https://sheih24.ru) · Source code is private (deployed in production)
+
+### 2. Konverter — offline file converter with a radial wheel
 
 ![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
 
@@ -70,7 +85,7 @@ Cross-platform offline file converter for macOS and Windows. Drag any file and h
 
 **Code:** [konverter](https://github.com/Sattorov-stack/konverter) · **Download:** [Latest release](https://github.com/Sattorov-stack/konverter/releases/latest)
 
-### 2. AutoTranslate — macOS menu bar text correction and translation
+### 3. AutoTranslate — macOS menu bar text correction and translation
 
 ![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
 
@@ -82,7 +97,7 @@ Native macOS menu bar utility that works inside any input field across Telegram,
 
 **Code:** [AutoTranslate](https://github.com/Sattorov-stack/AutoTranslate) · **Download:** [Latest release](https://github.com/Sattorov-stack/AutoTranslate/releases/latest)
 
-### 3. NotchApp — utility menu under the MacBook notch
+### 4. NotchApp — utility menu under the MacBook notch
 
 ![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
 
@@ -94,7 +109,7 @@ Native utility hub living directly under the MacBook notch: hover to open, move 
 
 **Code:** [notch-app](https://github.com/Sattorov-stack/notch-app)
 
-### 4. AutoService CRM — operations and accounting platform for auto repair shops
+### 5. AutoService CRM — operations and accounting platform for auto repair shops
 
 ![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
 
@@ -108,7 +123,7 @@ Web and mobile PWA platform built for auto repair shops and detailing centers. C
 
 Source code is private (deployed in production)
 
-### 5. Karavan Express — freight delivery platform
+### 6. Karavan Express — freight delivery platform
 
 ![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
 
@@ -120,7 +135,7 @@ End-to-end freight delivery and fleet management platform consisting of a native
 
 Source code is private
 
-### 6. AI Agent — Telegram assistant powered by local LLM
+### 7. AI Agent — Telegram assistant powered by local LLM
 
 ![status](https://img.shields.io/badge/private-808080?style=flat-square)
 
@@ -132,7 +147,7 @@ Self-hosted Telegram AI agent running on local language models via Ollama, desig
 
 Source code is private
 
-### 7. Server Guard — server monitoring and protection dashboard
+### 8. Server Guard — server monitoring and protection dashboard
 
 ![status](https://img.shields.io/badge/private-808080?style=flat-square)
 
@@ -144,7 +159,7 @@ Web dashboard for tracking Linux server health, service uptime, security alerts,
 
 Source code is private
 
-### 8. Daily Spark — automated video curation and publishing pipeline
+### 9. Daily Spark — automated video curation and publishing pipeline
 
 ![status](https://img.shields.io/badge/private-808080?style=flat-square)
 
