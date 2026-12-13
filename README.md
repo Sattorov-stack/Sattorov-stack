@@ -30,6 +30,7 @@
 |---|---|---|
 | [**Konverter**](https://github.com/Sattorov-stack/konverter) | Offline file converter with a radial "format wheel": video, audio, images, PDF, OCR, background removal, AI upscaling | SwiftUI · Electron · FFmpeg |
 | [**NotchApp**](https://github.com/Sattorov-stack/notch-app) | A menu that lives under the MacBook notch: hover to open, move away to close | Swift · macOS 15+ |
+| [**AutoTranslate**](https://github.com/Sattorov-stack/AutoTranslate) | Menu bar app for macOS: live text correction, instant translation, and text snippets in any input field | Swift · macOS 14+ · Ollama |
 | **Karavan Express** | Freight delivery platform: desktop client, server, and web | C++17 · Qt 6 · Node.js |
 | **AI Agent** | Telegram AI agent powered by a local LLM | Python · Ollama |
 | **Server Guard** | Server monitoring and protection dashboard | React · TypeScript · Vite |
