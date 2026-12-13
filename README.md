@@ -1,43 +1,157 @@
-<h1 align="center">Hi, I'm Bakhtiyor Sattorov 👋</h1>
-<p align="center">
-  Developer building Telegram bots, business automation, and native apps for macOS and desktop
-</p>
+# Hi, I'm Bakhtiyor Sattorov
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white" />
-  <img src="https://img.shields.io/badge/C++%20%2F%20Qt-41CD52?style=flat&logo=qt&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=flat&logo=electron&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white" />
-</p>
+**Full-stack and desktop developer.** I build native macOS utilities, business automation systems, Telegram bots, and cross-platform desktop applications — from architecture to Linux server deployment.
 
----
+- Production systems: auto service CRM, logistics and fleet management platforms (waybills, admin panels, client and driver workflows), and Telegram bots for tracking, accounting, and notifications.
+- Native macOS and desktop apps: SwiftUI menu bar and notch utilities, plus C++/Qt and Electron tools focused on speed, offline privacy, and clean interfaces.
+- Infrastructure and automation: Linux VPS setup and hardening, Nginx, Docker, n8n, local LLM pipelines (Ollama), and GitHub Actions.
 
-### 🧑‍💻 What I do
-- 🤖 **Telegram bots** for business: tracking, accounting, notifications, AI assistants
-- 🚚 **Logistics and fleet management systems**: waybills, admin panels, driver apps
-- 🍏 **macOS apps** with SwiftUI
-- 🖥 **Desktop apps** with C++/Qt and Electron
-- ⚙️ **Servers and automation**: Linux, Docker, n8n, GitHub Actions
+Open to interesting projects and collaborations — fastest way to reach me is Telegram.
 
-### 🚀 Featured projects
+## Stack
 
-| Project | Description | Stack |
-|---|---|---|
-| [**Konverter**](https://github.com/Sattorov-stack/konverter) | Offline file converter with a radial "format wheel": video, audio, images, PDF, OCR, background removal, AI upscaling | SwiftUI · Electron · FFmpeg |
-| [**NotchApp**](https://github.com/Sattorov-stack/notch-app) | A menu that lives under the MacBook notch: hover to open, move away to close | Swift · macOS 15+ |
-| [**AutoTranslate**](https://github.com/Sattorov-stack/AutoTranslate) | Menu bar app for macOS: live text correction, instant translation, and text snippets in any input field | Swift · macOS 14+ · Ollama |
-| **Karavan Express** | Freight delivery platform: desktop client, server, and web | C++17 · Qt 6 · Node.js |
-| **AI Agent** | Telegram AI agent powered by a local LLM | Python · Ollama |
-| **Server Guard** | Server monitoring and protection dashboard | React · TypeScript · Vite |
-| **Daily Spark** | Pipeline that picks trending videos and publishes them on a schedule | Python · GitHub Actions · rclone |
+**Desktop & macOS**
 
-### 📫 Contact
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white)
+![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Qt 6](https://img.shields.io/badge/Qt_6-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+
+**Backend & Automation**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram_Bots-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
+
+**Frontend**
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+**Infrastructure & Tools**
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+
 <p>
-  <a href="https://t.me/sntl_x"><img src="https://img.shields.io/badge/Telegram-@sntl__x-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
-  <a href="mailto:bahtiersattorov385@gmail.com"><img src="https://img.shields.io/badge/Email-bahtiersattorov385@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sattorov-stack&amp;show_icons=true&amp;count_private=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sattorov-stack&amp;layout=compact&amp;langs_count=8&amp;count_private=true&amp;theme=tokyonight&amp;hide_border=true" alt="Top Languages" />
 </p>
+
+## Projects
+
+### 1. Konverter — offline file converter with a radial wheel
+
+![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
+
+Cross-platform offline file converter for macOS and Windows. Drag any file and hold a modifier key to open a radial format wheel around the cursor — drop onto a segment to convert video, audio, images, or PDFs, extract text via OCR, remove backgrounds, or upscale media on-device with Real-ESRGAN.
+
+![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
+![macOS 14+](https://img.shields.io/badge/macOS_14%2B-000000?style=flat-square&logo=apple&logoColor=white)
+![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat-square)
+
+**Code:** [konverter](https://github.com/Sattorov-stack/konverter) · **Download:** [Latest release](https://github.com/Sattorov-stack/konverter/releases/latest)
+
+### 2. AutoTranslate — macOS menu bar text correction and translation
+
+![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
+
+Native macOS menu bar utility that works inside any input field across Telegram, browsers, mail, and messengers. Fixes typos and punctuation automatically after a short pause, translates on the fly via hotkey, and expands custom text snippets — with hybrid support for local Ollama models, cloud APIs, and built-in macOS frameworks.
+
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![macOS 14+](https://img.shields.io/badge/macOS_14%2B-000000?style=flat-square&logo=apple&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+
+**Code:** [AutoTranslate](https://github.com/Sattorov-stack/AutoTranslate) · **Download:** [Latest release](https://github.com/Sattorov-stack/AutoTranslate/releases/latest)
+
+### 3. NotchApp — utility menu under the MacBook notch
+
+![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
+
+Native utility hub living directly under the MacBook notch: hover to open, move away to close. Includes live system monitoring (CPU, RAM, battery health, disk, top processes), quick screenshot-to-OCR, screen color picker, and status hooks for Claude Code and Codex.
+
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white)
+![macOS 15+](https://img.shields.io/badge/macOS_15%2B-000000?style=flat-square&logo=apple&logoColor=white)
+
+**Code:** [notch-app](https://github.com/Sattorov-stack/notch-app)
+
+### 4. AutoService CRM — operations and accounting platform for auto repair shops
+
+![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
+
+Web and mobile PWA platform built for auto repair shops and detailing centers. Covers work orders, shift management and technician payroll, warehouse inventory and supplier invoices, appointment calendar, before/after photo tracking, role-based access control, and automated backups.
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+
+Source code is private (deployed in production)
+
+### 5. Karavan Express — freight delivery platform
+
+![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
+
+End-to-end freight delivery and fleet management platform consisting of a native desktop client, backend server, and web interface for waybills, order dispatch, and driver tracking.
+
+![C++17](https://img.shields.io/badge/C%2B%2B17-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Qt 6](https://img.shields.io/badge/Qt_6-41CD52?style=flat-square&logo=qt&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+
+Source code is private
+
+### 6. AI Agent — Telegram assistant powered by local LLM
+
+![status](https://img.shields.io/badge/private-808080?style=flat-square)
+
+Self-hosted Telegram AI agent running on local language models via Ollama, designed for private workflows and automated task execution without external API lock-in.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+
+Source code is private
+
+### 7. Server Guard — server monitoring and protection dashboard
+
+![status](https://img.shields.io/badge/private-808080?style=flat-square)
+
+Web dashboard for tracking Linux server health, service uptime, security alerts, and access activity in real time.
+
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
+
+Source code is private
+
+### 8. Daily Spark — automated video curation and publishing pipeline
+
+![status](https://img.shields.io/badge/private-808080?style=flat-square)
+
+Automated content pipeline that selects trending videos, processes assets, and publishes them on a schedule using GitHub Actions and cloud storage sync.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![rclone](https://img.shields.io/badge/rclone-3766AB?style=flat-square)
+
+Source code is private
+
+## Contact
+
+- Telegram — [@sntl_x](https://t.me/sntl_x)
+- Email — [bahtiersattorov385@gmail.com](mailto:bahtiersattorov385@gmail.com)
