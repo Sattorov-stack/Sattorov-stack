@@ -44,10 +44,11 @@ Open to interesting projects and collaborations — fastest way to reach me is T
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?style=flat-square&logo=ffmpeg&logoColor=white)
 
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Sattorov-stack&amp;show_icons=true&amp;count_private=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sattorov-stack&amp;layout=compact&amp;langs_count=8&amp;count_private=true&amp;theme=tokyonight&amp;hide_border=true" alt="Top Languages" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/overview-light.svg" />
+  <img alt="Engineering overview and codebase languages" src="assets/overview-dark.svg" width="100%" />
+</picture>
 
 ## Projects
 
