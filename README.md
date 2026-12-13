@@ -59,7 +59,7 @@ Open to interesting projects and collaborations — fastest way to reach me is T
 
 ### 1. Chaihana Sheikh — restaurant website, guest PWA, and QR ordering platform
 
-![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
+![status](https://img.shields.io/badge/pre--launch-3B82F6?style=flat-square)
 
 Full-featured website and ordering ecosystem for a 24/7 restaurant: public site with menu (116 dishes), table booking, banquets, delivery, and legal compliance pages. Includes a guest PWA with SMS/Telegram login and live chat, QR table ordering (split bills, guest treat mode, waiter call, tips), and a role-based staff workspace for admins, waiters, and kitchen with Telegram alerts and CSV reports.
 
@@ -69,7 +69,7 @@ Full-featured website and ordering ecosystem for a 24/7 restaurant: public site 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=flat-square&logo=pwa&logoColor=white)
 
-**Website:** [sheih24.ru](https://sheih24.ru) · Source code is private (deployed in production)
+Source code is private (pre-launch)
 
 ### 2. Konverter — offline file converter with a radial wheel
 
