@@ -61,7 +61,7 @@ Open to interesting projects and collaborations — fastest way to reach me is T
 
 ![status](https://img.shields.io/badge/pre--launch-3B82F6?style=flat-square)
 
-<img src="assets/projects/01-chaihana-sheikh.jpg" alt="Chaihana Sheikh preview" width="100%" />
+<img src="assets/projects/chaihana-sheikh-live.jpg" alt="Chaihana Sheikh live screenshot" width="100%" />
 
 Full-featured website and ordering ecosystem for a 24/7 restaurant: public site with menu (116 dishes), table booking, banquets, delivery, and legal compliance pages. Includes a guest PWA with SMS/Telegram login and live chat, QR table ordering (split bills, guest treat mode, waiter call, tips), and a role-based staff workspace for admins, waiters, and kitchen with Telegram alerts and CSV reports.
 
@@ -77,7 +77,7 @@ Source code is private (pre-launch)
 
 ![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
 
-<img src="assets/projects/02-zarzamin.jpg" alt="ZARZAMIN preview" width="100%" />
+<img src="assets/projects/zarzamin-live.jpg" alt="ZARZAMIN live screenshot" width="100%" />
 
 Full-stack onboarding and operations platform for a taxi and courier fleet (`zarzamin.ru`). Features a multilingual registration flow (6 languages: RU/EN/TJ/UZ/KG/KZ) with Yandex ID OAuth 2.0 login, dynamic document requirements and visual samples, a driver/courier cabinet with live status sync, and a dual-park Yandex Fleet API integration for Taxi and Delivery. Built with IP-allowlisted admin access, automated 7-day document retention cleanup, local font hosting, and Russian 152-FZ compliance.
 
@@ -131,7 +131,7 @@ Native utility hub living directly under the MacBook notch: hover to open, move 
 
 ![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
 
-<img src="assets/projects/06-autoservice-crm.jpg" alt="AutoService CRM preview" width="100%" />
+<img src="assets/projects/autoservice-crm-live.jpg" alt="AutoService CRM live screenshot" width="100%" />
 
 Web and mobile PWA platform built for auto repair shops and detailing centers. Covers work orders, shift management and technician payroll, warehouse inventory and supplier invoices, appointment calendar, before/after photo tracking, role-based access control, and automated backups.
 
@@ -147,7 +147,7 @@ Source code is private (deployed in production)
 
 ![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
 
-<img src="assets/projects/07-karavan-express.jpg" alt="Karavan Express preview" width="100%" />
+<img src="assets/projects/karavan-express-live.jpg" alt="Karavan Express live screenshot" width="100%" />
 
 End-to-end freight delivery and fleet management platform consisting of a native desktop client, backend server, and web interface for waybills, order dispatch, and driver tracking.
 
@@ -173,7 +173,7 @@ Source code is private
 
 ![status](https://img.shields.io/badge/private-808080?style=flat-square)
 
-<img src="assets/projects/09-server-guard.jpg" alt="Server Guard preview" width="100%" />
+<img src="assets/projects/server-guard-live.jpg" alt="Server Guard live screenshot" width="100%" />
 
 Web dashboard for tracking Linux server health, service uptime, security alerts, and access activity in real time.
 
