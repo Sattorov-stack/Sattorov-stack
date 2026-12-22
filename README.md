@@ -93,8 +93,6 @@ Source code is private (deployed in production)
 
 ![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
 
-<img src="assets/projects/03-konverter.jpg" alt="Konverter preview" width="100%" />
-
 Cross-platform offline file converter for macOS and Windows. Drag any file and hold a modifier key to open a radial format wheel around the cursor — drop onto a segment to convert video, audio, images, or PDFs, extract text via OCR, remove backgrounds, or upscale media on-device with Real-ESRGAN.
 
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white)
@@ -109,8 +107,6 @@ Cross-platform offline file converter for macOS and Windows. Drag any file and h
 
 ![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
 
-<img src="assets/projects/04-autotranslate.jpg" alt="AutoTranslate preview" width="100%" />
-
 Native macOS menu bar utility that works inside any input field across Telegram, browsers, mail, and messengers. Fixes typos and punctuation automatically after a short pause, translates on the fly via hotkey, and expands custom text snippets — with hybrid support for local Ollama models, cloud APIs, and built-in macOS frameworks.
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
@@ -122,8 +118,6 @@ Native macOS menu bar utility that works inside any input field across Telegram,
 ### 5. NotchApp — utility menu under the MacBook notch
 
 ![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
-
-<img src="assets/projects/05-notchapp.jpg" alt="NotchApp preview" width="100%" />
 
 Native utility hub living directly under the MacBook notch: hover to open, move away to close. Includes live system monitoring (CPU, RAM, battery health, disk, top processes), quick screenshot-to-OCR, screen color picker, and status hooks for Claude Code and Codex.
 
@@ -167,8 +161,6 @@ Source code is private
 
 ![status](https://img.shields.io/badge/private-808080?style=flat-square)
 
-<img src="assets/projects/08-ai-agent.jpg" alt="AI Agent preview" width="100%" />
-
 Self-hosted Telegram AI agent running on local language models via Ollama, designed for private workflows and automated task execution without external API lock-in.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -194,8 +186,6 @@ Source code is private
 ### 10. Daily Spark — automated video curation and publishing pipeline
 
 ![status](https://img.shields.io/badge/private-808080?style=flat-square)
-
-<img src="assets/projects/10-daily-spark.jpg" alt="Daily Spark preview" width="100%" />
 
 Automated content pipeline that selects trending videos, processes assets, and publishes them on a schedule using GitHub Actions and cloud storage sync.
 
