@@ -93,6 +93,8 @@ Source code is private (deployed in production)
 
 ![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
 
+<img src="assets/projects/konverter-live.jpg" alt="Konverter live screenshot" width="100%" />
+
 Cross-platform offline file converter for macOS and Windows. Drag any file and hold a modifier key to open a radial format wheel around the cursor — drop onto a segment to convert video, audio, images, or PDFs, extract text via OCR, remove backgrounds, or upscale media on-device with Real-ESRGAN.
 
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white)
@@ -131,7 +133,7 @@ Native utility hub living directly under the MacBook notch: hover to open, move 
 
 ![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
 
-<img src="assets/projects/autoservice-crm-live.jpg" alt="AutoService CRM live screenshot" width="100%" />
+<img src="assets/projects/autoservice-crm-inside.jpg" alt="AutoService CRM dashboard screenshot" width="100%" />
 
 Web and mobile PWA platform built for auto repair shops and detailing centers. Covers work orders, shift management and technician payroll, warehouse inventory and supplier invoices, appointment calendar, before/after photo tracking, role-based access control, and automated backups.
 
@@ -147,7 +149,7 @@ Source code is private (deployed in production)
 
 ![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
 
-<img src="assets/projects/karavan-express-live.jpg" alt="Karavan Express live screenshot" width="100%" />
+<img src="assets/projects/karavan-express-inside.jpg" alt="Karavan Express dashboard screenshot" width="100%" />
 
 End-to-end freight delivery and fleet management platform consisting of a native desktop client, backend server, and web interface for waybills, order dispatch, and driver tracking.
 
