@@ -71,7 +71,21 @@ Full-featured website and ordering ecosystem for a 24/7 restaurant: public site 
 
 Source code is private (pre-launch)
 
-### 2. Konverter — offline file converter with a radial wheel
+### 2. ZARZAMIN — taxi and delivery fleet onboarding platform
+
+![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
+
+Full-stack onboarding and operations platform for a taxi and courier fleet (`zarzamin.ru`). Features a multilingual registration flow (6 languages: RU/EN/TJ/UZ/KG/KZ) with Yandex ID OAuth 2.0 login, dynamic document requirements and visual samples, a driver/courier cabinet with live status sync, and a dual-park Yandex Fleet API integration for Taxi and Delivery. Built with IP-allowlisted admin access, automated 7-day document retention cleanup, local font hosting, and Russian 152-FZ compliance.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
+
+Source code is private (deployed in production)
+
+### 3. Konverter — offline file converter with a radial wheel
 
 ![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
 
@@ -85,7 +99,7 @@ Cross-platform offline file converter for macOS and Windows. Drag any file and h
 
 **Code:** [konverter](https://github.com/Sattorov-stack/konverter) · **Download:** [Latest release](https://github.com/Sattorov-stack/konverter/releases/latest)
 
-### 3. AutoTranslate — macOS menu bar text correction and translation
+### 4. AutoTranslate — macOS menu bar text correction and translation
 
 ![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
 
@@ -97,7 +111,7 @@ Native macOS menu bar utility that works inside any input field across Telegram,
 
 **Code:** [AutoTranslate](https://github.com/Sattorov-stack/AutoTranslate) · **Download:** [Latest release](https://github.com/Sattorov-stack/AutoTranslate/releases/latest)
 
-### 4. NotchApp — utility menu under the MacBook notch
+### 5. NotchApp — utility menu under the MacBook notch
 
 ![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
 
@@ -109,7 +123,7 @@ Native utility hub living directly under the MacBook notch: hover to open, move 
 
 **Code:** [notch-app](https://github.com/Sattorov-stack/notch-app)
 
-### 5. AutoService CRM — operations and accounting platform for auto repair shops
+### 6. AutoService CRM — operations and accounting platform for auto repair shops
 
 ![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
 
@@ -123,7 +137,7 @@ Web and mobile PWA platform built for auto repair shops and detailing centers. C
 
 Source code is private (deployed in production)
 
-### 6. Karavan Express — freight delivery platform
+### 7. Karavan Express — freight delivery platform
 
 ![status](https://img.shields.io/badge/production-2E7D32?style=flat-square)
 
@@ -135,7 +149,7 @@ End-to-end freight delivery and fleet management platform consisting of a native
 
 Source code is private
 
-### 7. AI Agent — Telegram assistant powered by local LLM
+### 8. AI Agent — Telegram assistant powered by local LLM
 
 ![status](https://img.shields.io/badge/private-808080?style=flat-square)
 
@@ -147,7 +161,7 @@ Self-hosted Telegram AI agent running on local language models via Ollama, desig
 
 Source code is private
 
-### 8. Server Guard — server monitoring and protection dashboard
+### 9. Server Guard — server monitoring and protection dashboard
 
 ![status](https://img.shields.io/badge/private-808080?style=flat-square)
 
@@ -159,7 +173,7 @@ Web dashboard for tracking Linux server health, service uptime, security alerts,
 
 Source code is private
 
-### 9. Daily Spark — automated video curation and publishing pipeline
+### 10. Daily Spark — automated video curation and publishing pipeline
 
 ![status](https://img.shields.io/badge/private-808080?style=flat-square)
 
