@@ -121,7 +121,7 @@ Native macOS menu bar utility that works inside any input field across Telegram,
 
 ![status](https://img.shields.io/badge/open_source-2E7D32?style=flat-square)
 
-Native utility hub living directly under the MacBook notch: hover to open, move away to close. Includes live system monitoring (CPU, RAM, battery health, disk, top processes), quick screenshot-to-OCR, screen color picker, and status hooks for Claude Code and Codex.
+Native utility hub living directly under the MacBook notch: hover to open, move away to close. Includes live system monitoring (CPU, RAM, battery health, disk, top processes), quick screenshot-to-OCR, screen color picker, teleprompter, and status hooks for Claude Code and Codex. Built with `NSWindow.sharingType = .none` so the notch menu and teleprompter stay completely invisible during screen sharing, video calls, and screenshots.
 
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
 ![SwiftUI](https://img.shields.io/badge/SwiftUI-007AFF?style=flat-square&logo=swift&logoColor=white)
